@@ -1,0 +1,5 @@
+interface:
+  display_name: Режиссёр киношных Reels
+  short_description: Планируйте историю, кадры, свет, звук и монтаж коротких видео
+  default_prompt: Используй $cinematic-reels-director для создания киношного Reels
+    по моей идее.
